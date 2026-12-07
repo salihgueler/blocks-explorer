@@ -1,0 +1,2 @@
+{"id":"7ca518f3-7d5a-423e-8f65-bd969e7adea9","stage":"production","startedAt":"2026-12-01T19:36:37.220Z","gitSha":"d39164c53996d6115b8b9358619edc91e39a9374","region":"eu-central-1","stackName":"blocks-explorer-stack-prod","status":"IN_PROGRESS"}
+{"id":"7ca518f3-7d5a-423e-8f65-bd969e7adea9","stage":"production","startedAt":"2026-12-01T19:36:37.220Z","gitSha":"d39164c53996d6115b8b9358619edc91e39a9374","region":"eu-central-1","stackName":"blocks-explorer-stack-prod","status":"SUCCEEDED","finishedAt":"2026-12-01T19:44:05.955Z"}
